@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronFit Lab | Performance Gear</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0d0d0d;
+            color: #fff;
+        }
+
+        header {
+            background: #111;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        header h1 {
+            letter-spacing: 2px;
+            font-size: 28px;
+            color: #e3001a;
+        }
+
+        nav a {
+            color: #ccc;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        .hero {
+            height: 85vh;
+            background: url('https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text h2 {
+            font-size: 50px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #ddd;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e3001a;
+            padding: 14px 26px;
+            color: #fff;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .section {
+            padding: 60px 40px;
+        }
+
+        .section h3 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+            gap: 30px;
+        }
+
+        .product {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 14px;
+        }
+
+        .product h4 {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background: #111;
+            padding: 20px;
+            text-align: center;
+            color: #777;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IRONFIT LAB</h1>
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>La armadura del atleta moderno</h2>
+        <p>Equipamiento de alto rendimiento diseñado para soportar tus entrenamientos más duros.</p>
+        <a href="#productos" class="btn">Explorar colección</a>
+    </div>
+</section>
+
+<section class="section" id="productos">
+    <h3>Productos destacados</h3>
+
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1657299158085-65e0052e70bd?auto=format&fit=crop&w=800&q=60" alt="">
+            <h4>Camiseta de compresión Elite</h4>
+            <p>Transpiración avanzada y ajuste perfecto.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1598971639058-0996a570d98f?auto=format&fit=crop&w=800&q=60" alt="">
+            <h4>Joggers IronFlex</h4>
+            <p>Comodidad absoluta para entrenar y vestir.</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07c?auto=format&fit=crop&w=800&q=60" alt="">
+            <h4>Compresión MaxFlow</h4>
+            <p>Elasticidad y rendimiento para atletas de élite.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="nosotros">
+    <h3>Sobre IronFit Lab</h3>
+    <p>
+        Somos un laboratorio de rendimiento dedicado a crear ropa que potencie tu capacidad física.  
+        Nuestro enfoque combina tecnología textil avanzada, diseño funcional y estética moderna.
+    </p>
+</section>
+
+<section class="section" id="contacto">
+    <h3>Contacto</h3>
+    <p>Email: contacto@ironfitlab.com</p>
+    <p>Instagram: @ironfitlab</p>
+</section>
+
+<footer>
+    © 2025 IronFit Lab – Performance Reinvented
+</footer>
+
+</body>
+</html>
